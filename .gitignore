@@ -1,0 +1,17 @@
+# dependências e build
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# segredos — nunca versionar
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel
+
+# configurações locais do Claude
+.claude/settings.local.json

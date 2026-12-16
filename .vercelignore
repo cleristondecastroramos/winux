@@ -1,0 +1,9 @@
+# Nunca enviar segredos nem arquivos locais para a Vercel
+.env
+.env.*
+!.env.example
+node_modules
+.next
+referencias
+.claude
+*.tsbuildinfo
