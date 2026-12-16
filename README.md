@@ -130,7 +130,9 @@ Se essas variáveis ficarem vazias, o site só não envia o e-mail e o resto fun
 ## 7. Site publicado
 
 - Produção: https://winux-tecnologia.vercel.app (projeto `winux-tecnologia` na Vercel)
-- Novo deploy pelo terminal: `npx vercel deploy --prod`
+- Código: https://github.com/cleristondecastroramos/winux (conectado à Vercel)
+- **Deploy automático:** cada `git push` na branch `main` publica em produção; outras branches geram uma prévia com link próprio.
+- Deploy manual pelo terminal (opcional): `npx vercel deploy --prod`
 - Animações: CSS + um único IntersectionObserver (`src/components/ui/Reveal.tsx`), respeitando `prefers-reduced-motion`. Troquei a biblioteca de animação por essa versão leve para a página carregar mais rápido no celular.
 - O painel `/admin` só funciona depois de cadastrar `ADMIN_EMAIL` e `ADMIN_PASSWORD_HASH` na Vercel.
 
