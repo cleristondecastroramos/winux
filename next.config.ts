@@ -15,6 +15,17 @@ const nextConfig: NextConfig = {
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];
   },
+  // Endereço oficial sem "www": quem acessar www.winuxtecnologia.com.br é levado para winuxtecnologia.com.br.
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.winuxtecnologia.com.br" }],
+        destination: "https://winuxtecnologia.com.br/:path*",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

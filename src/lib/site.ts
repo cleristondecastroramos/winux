@@ -9,7 +9,7 @@ const whatsappNumber = "5586994158484"; // principal: (86) 99415-8484
 export const site = {
   name: "Winux Tecnologia",
   shortName: "Winux",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.winuxtecnologia.com.br").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://winuxtecnologia.com.br").replace(/\/$/, ""),
   description:
     "Certificado digital e-CPF e e-CNPJ (A1, A3 e em Nuvem) em Teresina e em todo o Brasil, com atendimento rápido, emissão online ou presencial e suporte do início ao fim.",
   city: "Teresina",

@@ -121,7 +121,7 @@ Se essas variáveis ficarem vazias, o site só não envia o e-mail e o resto fun
    `DATABASE_URL`, `IP_HASH_SALT`, `ADMIN_EMAIL`, `ADMIN_PASSWORD_HASH`, `SESSION_SECRET`, `NEXT_PUBLIC_SITE_URL` e, se for usar, as do Resend.
    - Outra opção para o banco: a integração oficial **Neon** da Vercel (em **Storage**) cria o `DATABASE_URL` automaticamente.
 4. Clique em **Deploy**.
-5. **Domínio:** em **Settings → Domains**, adicione `winuxtecnologia.com.br` e `www.winuxtecnologia.com.br` e configure o DNS no seu registrador (Registro.br) como a Vercel indicar. Depois, ajuste `NEXT_PUBLIC_SITE_URL` e faça um novo deploy.
+5. **Domínio (já configurado):** `winuxtecnologia.com.br` e `www` estão no projeto. DNS no Registro.br: `A @ 216.198.79.1`, `A @ 64.29.17.1` e `CNAME www b9249505072e4ec1.vercel-dns-017.com`. `NEXT_PUBLIC_SITE_URL=https://winuxtecnologia.com.br`.
 
 > Nunca use o prefixo `NEXT_PUBLIC_` em `DATABASE_URL` nem nas outras variáveis secretas. O cliente do banco (`src/lib/db.ts`) importa `server-only`, então o build falha se alguém tentar usá-lo num componente de cliente.
 
@@ -129,7 +129,7 @@ Se essas variáveis ficarem vazias, o site só não envia o e-mail e o resto fun
 
 ## 7. Site publicado
 
-- Produção: https://winux-tecnologia.vercel.app (projeto `winux-tecnologia` na Vercel)
+- Produção: https://winuxtecnologia.com.br (projeto `winux-tecnologia` na Vercel; `www` redireciona para o endereço sem www, e https://winux-tecnologia.vercel.app continua ativo)
 - Código: https://github.com/cleristondecastroramos/winux (conectado à Vercel)
 - **Deploy automático:** cada `git push` na branch `main` publica em produção; outras branches geram uma prévia com link próprio.
 - Deploy manual pelo terminal (opcional): `npx vercel deploy --prod`
